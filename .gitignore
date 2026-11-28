@@ -1,0 +1,17 @@
+# Build output
+example/demo_app
+*.o
+*.dSYM
+*.a
+
+# Dear ImGui runtime layout state
+imgui.ini
+
+# Third-party deps (fetched by scripts/setup_vendor.sh)
+vendor/
+
+# macOS
+.DS_Store
+
+# Local scratch
+imgui.zip
