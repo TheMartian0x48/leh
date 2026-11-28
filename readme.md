@@ -3,6 +3,8 @@
 A themed widget library for Dear ImGui, written in Odin. Buttons, inputs, selects,
 tabs, menus, tooltips, alerts, progress bars and more, all restyled from one `Theme`.
 
+![demo-screenshot](./demo-screenshot.png)
+
 ## Install
 
 Clone this repo and `odin-imgui` (see `scripts/setup_vendor.sh` for the tested
