@@ -20,7 +20,7 @@ badge_gallery :: proc() {
 
 	ui.separator_text("Radius")
 	for radius in ui.Radius {
-		if radius != .None {
+		if radius != .Default {
 			ui.same_line()
 		}
 		id += 1

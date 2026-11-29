@@ -24,9 +24,9 @@ Progress_Config :: struct {
 
 @(private)
 PROGRESS_HEIGHT := [Size]f32 {
-	.Default = 13,
-	.Small   = 10,
-	.Large   = 16,
+	.Default = 15,
+	.Small   = 12,
+	.Large   = 18,
 }
 
 @(private)

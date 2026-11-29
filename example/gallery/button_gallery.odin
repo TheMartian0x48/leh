@@ -42,11 +42,14 @@ button_gallery :: proc() {
 			for shape in ui.Shape {
 				ui.text_colored(
 					ui.theme().text_muted,
-					"{{kind = .%v, shape = .%v, size = %s}}", kind, shape, s.name,
+					"{{kind = .%v, shape = .%v, size = %s}}",
+					kind,
+					shape,
+					s.name,
 				)
 
 				for radius in ui.Radius {
-					if radius != .None {
+					if radius != .Default {
 						ui.same_line()
 					}
 					id += 1

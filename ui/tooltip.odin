@@ -21,7 +21,7 @@ Tooltip_Config :: struct {
 TOOLTIP_MAX_WIDTH :: 320.0
 
 @(private)
-TOOLTIP_PADDING :: Vec2{10, 6}
+TOOLTIP_PADDING :: Vec2{10, 10}
 
 // Attach to the item drawn just before the call. Shows when it is hovered, even
 // if the item is disabled.

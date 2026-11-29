@@ -5,8 +5,8 @@ import "core:fmt"
 
 import im "deps:odin-imgui"
 
-import "leh:ui"
 import "gallery"
+import "leh:ui"
 
 SIDEBAR_WIDTH :: 180
 
@@ -65,23 +65,23 @@ theme_by_name :: proc(name: Theme_Name) -> ui.Theme {
 Gallery :: enum {
 	Accordion,
 	Alert,
+	Badge,
 	Button,
 	Checkbox,
-	Radio,
-	Select,
+	Font,
+	Hyperlink,
 	Input,
 	List,
-	Hyperlink,
-	Tabs,
-	Tooltip,
 	Menu,
-	Progress,
 	Palette,
-	Badge,
 	Popup,
-	Font,
-	Text,
+	Progress,
+	Radio,
+	Select,
 	Table,
+	Tabs,
+	Text,
+	Tooltip,
 }
 main :: proc() {
 	state := State {

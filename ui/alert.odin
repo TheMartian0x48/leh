@@ -36,7 +36,7 @@ alert_icon :: proc(kind: Kind) -> cstring {
 @(private)
 ALERT_PADDING :: im.Vec2{12, 10}
 @(private)
-ALERT_CLOSE_WIDTH :: 28.0
+ALERT_DISMISSIBLE_PADDING :: 28.0
 
 // Colors actually used for a kind + shape.
 @(private)
@@ -90,23 +90,18 @@ alert :: proc(title, message: cstring, cfg: Alert_Config = {}) -> (dismissed: bo
 	}
 	defer im.EndChild()
 
-	right_pad: f32 = cfg.dismissible ? ALERT_CLOSE_WIDTH : 0
+	right_pad: f32 = cfg.dismissible ? ALERT_DISMISSIBLE_PADDING : 0
 
 	if cfg.dismissible {
 		// Top-right corner, then rewind so the text starts where it would have.
 		start := im.GetCursorPos()
 		im.SetCursorPos(
-			{im.GetWindowWidth() - ALERT_PADDING.x - ALERT_CLOSE_WIDTH, ALERT_PADDING.y - 4},
-		)
-		dismissed = button(
-			ICON_X,
 			{
-				kind = .Secondary,
-				shape = .Text,
-				padding = .Compact,
-				dims = {ALERT_CLOSE_WIDTH, 0},
+				im.GetWindowWidth() - ALERT_PADDING.x - ALERT_DISMISSIBLE_PADDING,
+				ALERT_PADDING.y - 4,
 			},
 		)
+		dismissed = button(ICON_X, {kind = .Secondary, shape = .Text, padding = .Comfortable})
 		im.SetCursorPos(start)
 	}
 
